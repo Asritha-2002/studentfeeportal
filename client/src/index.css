@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+    /* Hide default password reveal icon (Edge, Chrome, etc.) */
+    input::-ms-reveal,
+    input::-ms-clear {
+      display: none;
+    }
+
+    input[type="password"]::-webkit-credentials-auto-fill-button,
+    input[type="password"]::-webkit-clear-button,
+    input[type="password"]::-webkit-reveal-button {
+      display: none !important;
+    }
+
+
